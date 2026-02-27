@@ -1,0 +1,106 @@
+# exp02
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Styling Demo</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Page Styling */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: #ffffff;
+        }
+
+        /* Header */
+        header {
+            background-color: rgba(0, 0, 0, 0.4);
+            text-align: center;
+            padding: 30px;
+            border-bottom: 5px solid #ffffff;
+        }
+
+        header h1 {
+            font-size: 40px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 3px 3px 5px black;
+        }
+
+        /* Card Section */
+        .card {
+            background: white;
+            color: #333;
+            width: 300px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 15px;
+            border: 3px solid #764ba2;
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #764ba2;
+            font-weight: 600;
+        }
+
+        .card p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Button Styling */
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: linear-gradient(to right, #ff512f, #dd2476);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: linear-gradient(to right, #dd2476, #ff512f);
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: rgba(0, 0, 0, 0.5);
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CSS3 Styling Example</h1>
+    </header>
+
+    <div class="card">
+        <h2>Welcome</h2>
+        <p>
+            This example demonstrates HTML structure with various CSS3 styles 
+            including gradients, borders, fonts, shadows, and hover effects.
+        </p>
+        <a href="#" class="btn">Learn More</a>
+    </div>
+
+    <footer>
+        © 2026 Web Design Demo
+    </footer>
+
+</body>
+</html>
